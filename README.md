@@ -8,6 +8,10 @@ Public research companion for the study of representation limits and transfer-se
 
 The application starts with a clearly marked **synthetic 20-day example**. Choose either candidate lattice, a descriptive loss threshold, or import a complete-day interval-energy CSV. It calculates the frozen four-label loss, the exact same-budget percentile and the exact local floor, and separates selection excess from the floor. Inputs stay in the browser. This is a model-conditional research demonstration, not a battery-sizing recommendation, a physical installation design, or a prospective guarantee.
 
+### Companion 2.0
+
+The default example and original scientific engine remain unchanged. Added holdout energy totals, average daily power profiles, a modeled EV energy-supply comparison, exact retrospective budget curves for 1–4 labels, minimum nominal-label cardinality at the selected threshold, requirement-level coverage gaps, candidate filters, CSV/JSON export and browser print/PDF. All results are local to the browser. These are observed-response diagnostics, not future guarantees or battery recommendations.
+
 ## Scientific reproduction
 
 - **[Download the complete approved R6R8 public reproducibility archive](reproducibility/R6R8_PUBLIC_REPRODUCIBILITY_LICENSE_CORRECTED_V04R2_20260922.zip)**. Exact SHA-256: `4017d7a3107832ef20deb54041dbc9663e73f3c774818e9c8978ff9264799e18`.

@@ -2,12 +2,17 @@
   "status": "PASS",
   "checks": [
     "default 5x5: 25 candidate rows and exact decomposition",
+    "energy charts and exact budgets rendered",
+    "candidate filter",
+    "candidate CSV export",
+    "print action",
     "3x3 screen and 126 subsets",
     "local file upload",
     "result JSON export",
     "example CSV export",
     "invalid data rejected; stale results cleared",
     "example reset",
+    "zero-benefit additional outputs undefined",
     "mobile viewport no horizontal overflow"
   ],
   "page_errors": [],

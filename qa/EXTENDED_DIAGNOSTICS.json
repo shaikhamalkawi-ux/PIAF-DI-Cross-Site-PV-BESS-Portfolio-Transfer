@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "fixture_checks": [
+    {
+      "minutes": 1,
+      "grid": "3x3",
+      "minimum_labels": 2,
+      "status": "PASS"
+    },
+    {
+      "minutes": 1,
+      "grid": "5x5",
+      "minimum_labels": 3,
+      "status": "PASS"
+    },
+    {
+      "minutes": 15,
+      "grid": "3x3",
+      "minimum_labels": 2,
+      "status": "PASS"
+    },
+    {
+      "minutes": 15,
+      "grid": "5x5",
+      "minimum_labels": 3,
+      "status": "PASS"
+    },
+    {
+      "minutes": 30,
+      "grid": "3x3",
+      "minimum_labels": 2,
+      "status": "PASS"
+    },
+    {
+      "minutes": 30,
+      "grid": "5x5",
+      "minimum_labels": 3,
+      "status": "PASS"
+    },
+    {
+      "minutes": 60,
+      "grid": "3x3",
+      "minimum_labels": 3,
+      "status": "PASS"
+    },
+    {
+      "minutes": 60,
+      "grid": "5x5",
+      "minimum_labels": 4,
+      "status": "PASS"
+    }
+  ],
+  "random_milp_minimum_cardinality_checks": 120
+}
