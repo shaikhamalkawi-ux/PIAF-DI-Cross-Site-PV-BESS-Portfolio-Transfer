@@ -1,0 +1,16 @@
+path,licence,scope,attribution
+r6r8_current/code/reproducibility/reference/derived/slimpark_admission_support.csv,CC-BY-NC-SA-4.0,SlimPark-derived output; applicable copyright/database rights,licenses/SLIMPARK_ATTRIBUTION_AND_NOTICE.md
+r6r8_current/code/reproducibility/reference/derived/slimpark_candidate_quantiles.csv,CC-BY-NC-SA-4.0,SlimPark-derived output; applicable copyright/database rights,licenses/SLIMPARK_ATTRIBUTION_AND_NOTICE.md
+r6r8_current/code/reproducibility/reference/derived/slimpark_candidate_responses.csv,CC-BY-NC-SA-4.0,SlimPark-derived output; applicable copyright/database rights,licenses/SLIMPARK_ATTRIBUTION_AND_NOTICE.md
+r6r8_current/code/reproducibility/reference/derived/slimpark_primary_results.csv,CC-BY-NC-SA-4.0,SlimPark-derived output; applicable copyright/database rights,licenses/SLIMPARK_ATTRIBUTION_AND_NOTICE.md
+r6r8_current/code/reproducibility/reference/derived/slimpark_source_qa.json,CC-BY-NC-SA-4.0,SlimPark-derived output; applicable copyright/database rights,licenses/SLIMPARK_ATTRIBUTION_AND_NOTICE.md
+r6r8_current/replay_output/slimpark/R6R8_SLIMPARK_VERIFICATION.csv,CC-BY-NC-SA-4.0,SlimPark-derived output; applicable copyright/database rights,licenses/SLIMPARK_ATTRIBUTION_AND_NOTICE.md
+r6r8_current/replay_output/slimpark/slimpark_admission_support.csv,CC-BY-NC-SA-4.0,SlimPark-derived output; applicable copyright/database rights,licenses/SLIMPARK_ATTRIBUTION_AND_NOTICE.md
+r6r8_current/replay_output/slimpark/slimpark_all_branch_results.csv,CC-BY-NC-SA-4.0,SlimPark-derived output; applicable copyright/database rights,licenses/SLIMPARK_ATTRIBUTION_AND_NOTICE.md
+r6r8_current/replay_output/slimpark/slimpark_candidate_quantiles.csv,CC-BY-NC-SA-4.0,SlimPark-derived output; applicable copyright/database rights,licenses/SLIMPARK_ATTRIBUTION_AND_NOTICE.md
+r6r8_current/replay_output/slimpark/slimpark_candidate_responses.csv,CC-BY-NC-SA-4.0,SlimPark-derived output; applicable copyright/database rights,licenses/SLIMPARK_ATTRIBUTION_AND_NOTICE.md
+r6r8_current/replay_output/slimpark/slimpark_primary_results.csv,CC-BY-NC-SA-4.0,SlimPark-derived output; applicable copyright/database rights,licenses/SLIMPARK_ATTRIBUTION_AND_NOTICE.md
+r6r8_current/replay_output/slimpark/slimpark_source_qa.json,CC-BY-NC-SA-4.0,SlimPark-derived output; applicable copyright/database rights,licenses/SLIMPARK_ATTRIBUTION_AND_NOTICE.md
+r6r8_current/code/reproducibility/reference/definitions/headline_reported_values.csv,CC-BY-4.0 AND CC-BY-NC-SA-4.0,Rows where family=SlimPark all9 native: CC-BY-NC-SA-4.0; other author-owned contributions: CC-BY-4.0,licenses/SLIMPARK_ATTRIBUTION_AND_NOTICE.md
+r6r8_current/control_records/R6R8_PERCENTILE_INTEGER_COMPATIBILITY.csv,CC-BY-4.0 AND CC-BY-NC-SA-4.0,Rows where case starts SlimPark: CC-BY-NC-SA-4.0; other author-owned contributions: CC-BY-4.0,licenses/SLIMPARK_ATTRIBUTION_AND_NOTICE.md
+r6r8_current/control_records/verify_reported_arithmetic.py,MIT AND CC-BY-NC-SA-4.0,"Original code: MIT; checks tuples (126,120,95.238), (12650,12271,97.004), (12650,12337,97.526): CC-BY-NC-SA-4.0 where rights apply",licenses/SLIMPARK_ATTRIBUTION_AND_NOTICE.md

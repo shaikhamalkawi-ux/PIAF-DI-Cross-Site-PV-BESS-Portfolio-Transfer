@@ -1,0 +1,81 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "case": "synthetic_example",
+      "minutes": 1,
+      "grid": "3x3",
+      "max_abs_difference": 0,
+      "status": "PASS"
+    },
+    {
+      "case": "synthetic_example",
+      "minutes": 1,
+      "grid": "5x5",
+      "max_abs_difference": 0,
+      "status": "PASS"
+    },
+    {
+      "case": "synthetic_example",
+      "minutes": 15,
+      "grid": "3x3",
+      "max_abs_difference": 0,
+      "status": "PASS"
+    },
+    {
+      "case": "synthetic_example",
+      "minutes": 15,
+      "grid": "5x5",
+      "max_abs_difference": 0,
+      "status": "PASS"
+    },
+    {
+      "case": "synthetic_example",
+      "minutes": 30,
+      "grid": "3x3",
+      "max_abs_difference": 0,
+      "status": "PASS"
+    },
+    {
+      "case": "synthetic_example",
+      "minutes": 30,
+      "grid": "5x5",
+      "max_abs_difference": 0,
+      "status": "PASS"
+    },
+    {
+      "case": "synthetic_example",
+      "minutes": 60,
+      "grid": "3x3",
+      "max_abs_difference": 0,
+      "status": "PASS"
+    },
+    {
+      "case": "synthetic_example",
+      "minutes": 60,
+      "grid": "5x5",
+      "max_abs_difference": 0,
+      "status": "PASS"
+    },
+    {
+      "case": "zero_pv_undefined",
+      "minutes": 60,
+      "grid": "5x5",
+      "max_abs_difference": 0,
+      "status": "PASS"
+    },
+    {
+      "case": "duplicate",
+      "status": "PASS_REJECTED"
+    },
+    {
+      "case": "missing",
+      "status": "PASS_REJECTED"
+    },
+    {
+      "case": "negative",
+      "status": "PASS_REJECTED"
+    }
+  ],
+  "maximum_abs_numeric_difference": 0
+}

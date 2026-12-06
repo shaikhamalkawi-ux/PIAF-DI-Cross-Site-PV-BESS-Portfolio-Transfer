@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "checks": [
+    "default 5x5: 25 candidate rows and exact decomposition",
+    "3x3 screen and 126 subsets",
+    "local file upload",
+    "result JSON export",
+    "example CSV export",
+    "invalid data rejected; stale results cleared",
+    "example reset",
+    "mobile viewport no horizontal overflow"
+  ],
+  "page_errors": [],
+  "external_network_requests": []
+}

@@ -1,31 +1,20 @@
-# PIAF-DI Cross-Site PV-BESS Portfolio Transfer
+# PIAF-DI — Cross-site PV–battery candidate portfolio transfer
 
-Working repository for the PIAF-DI Paper B research workflow.
+Public research companion for the study of representation limits and transfer-selection loss in solar-powered EV charging. The deposited R6R8 scientific baseline remains unchanged. The author-review manuscript is not redistributed here.
 
-## Paper
-**Cross-Site Reuse of Compact PV-Battery Candidate Portfolios: Representation Limits and Transfer-Selection Loss**
+## Interactive HTML companion
 
-Target journal: **Journal of Energy Storage (JEST)**
+**[Open the browser application (GitHub Pages)](https://shaikhamalkawi-ux.github.io/PIAF-DI-Cross-Site-PV-BESS-Portfolio-Transfer/)** — hosting requires the repository owner to enable Pages using `main` / `/docs`. Until deployment is confirmed, [download the standalone HTML file](https://raw.githubusercontent.com/shaikhamalkawi-ux/PIAF-DI-Cross-Site-PV-BESS-Portfolio-Transfer/main/docs/index.html) (save as `index.html` and open it in a browser). No Python, accounts, or server are needed to run the downloaded file.
 
-## Active scientific baseline
-`PIAF_DI_PaperB_v29R3R6R6R8_JEST`
+The application starts with a clearly marked **synthetic 20-day example**. Choose either candidate lattice, a descriptive loss threshold, or import a complete-day interval-energy CSV. It calculates the frozen four-label loss, the exact same-budget percentile and the exact local floor, and separates selection excess from the floor. Inputs stay in the browser. This is a model-conditional research demonstration, not a battery-sizing recommendation, a physical installation design, or a prospective guarantee.
 
-Current decision: **retain R6R8 science**. Do not open a new scientific version unless a reproducible source/model/numerical error changes a locked scientific result or conclusion.
+## Scientific reproduction
 
-## Working model
-- Google Drive is the controlled file workspace for manuscripts, packages, large data, and Codex returns.
-- GitHub is the version-controlled code, instructions, manifests, QA, and reproducibility layer.
-- Codex should read `CODEX_INSTRUCTIONS.md` before making changes.
-- ChatGPT reviews Codex returns before anything is labelled submission-ready.
+- **[Download the complete approved R6R8 public reproducibility archive](reproducibility/R6R8_PUBLIC_REPRODUCIBILITY_LICENSE_CORRECTED_V04R2_20260922.zip)**. Exact SHA-256: `4017d7a3107832ef20deb54041dbc9663e73f3c774818e9c8978ff9264799e18`.
+- Archival DOI recorded in the manuscript: [10.5281/zenodo.22894501](https://doi.org/10.5281/zenodo.22894501). This repository update does not create a new DOI or alter that archive.
+- Read the [reproduction instructions](reproducibility/README.md), [source identities and hashes](data_manifest/SOURCE_LOCKS.csv), and [application verification](qa/README.md).
+- For the original complete replay, extract the archive and follow its `README.md`; do not confuse the HTML example with empirical replication. Original third-party raw sources are obtained directly from their repositories.
 
-## Google Drive workspace
-Private project workspace:
-`PIAF_DI_PaperB_R6R8_CODEX_WORKSPACE`
+## Licences and publication boundary
 
-Folder:
-https://drive.google.com/drive/folders/125rI_3FaZh3rKqsxCnIazTk9npJGETPe
-
-## Important
-This repository is currently **public**. Do not commit unpublished manuscript PDFs, restricted/raw datasets, author-private metadata, or controlled source archives here until the repository visibility is changed or the authors explicitly approve public release.
-
-Public-safe reproducibility material can be added after audit and source-licence review.
+The archived author-approved release is component-licensed: MIT for original software, CC BY 4.0 for the eligible original documentation/contributions, CC BY-NC-SA 4.0 for the scoped SlimPark adaptations. Preserve the archive's [licence map and notices](LICENSES.md). The new HTML companion and Python companion are original software under the same MIT code licence; the synthetic example is a generated demonstration. The linked ZIP is **not** wholly MIT. No private Drive workspace identifiers, unpublished manuscript, confidential information, or additional third-party raw datasets are introduced in this update. Subsequent private research extensions are not promoted into the deposited manuscript or public archive.

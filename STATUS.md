@@ -1,32 +1,8 @@
-# Project Status
+# Public companion status
 
-## Active baseline
-`PIAF_DI_PaperB_v29R3R6R6R8_JEST`
-
-## Target
-Journal of Energy Storage (JEST)
-
-## Scientific status
-**RETAIN R6R8 SCIENCE**
-
-No new scientific version is justified unless a reproducible source/model/numerical error changes a locked result, evidence object, equation, or conclusion.
-
-## Current closure stage
-- Scientific/adversarial audit: PASS
-- Reported-value arithmetic cross-check: PASS
-- Norway/Boulder inherited branch: retained
-- Dingle inherited branch: retained
-- SlimPark manuscript/supplement integration: retained
-- Full R6R8 source-to-result replay: HOLD pending executable/source reconstruction or recovery
-- Final R6R8 clean source/package QA: HOLD
-- JEST submission-ready label: HOLD
-
-## Production-only fixes already identified
-1. Shorten the abstract without changing scientific content.
-2. Update the no-external-outcome tie sentence to include SlimPark.
-
-These do not justify R6R9.
-
-## Canonical controlled workspace
-Google Drive:
-https://drive.google.com/drive/folders/125rI_3FaZh3rKqsxCnIazTk9npJGETPe
+- R6R8: previously approved public reproducibility baseline, unchanged.
+- Public archive: exact V04R2 licence-corrected archive, no new data or scientific results.
+- HTML companion: deterministic four-label demonstration with synthetic example and local CSV input; browser/Python checks documented under `qa/`.
+- GitHub Pages: deployment configuration must be enabled and the public URL tested before being represented as a live hosted application.
+- Manuscript: public links may be added in a separate author-review production copy. The deposited archive and the submitted manuscript are not modified or resubmitted by this update.
+- Private research extensions are not part of this public companion.
